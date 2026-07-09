@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JM² Digital Solutions — From Idea to Live Product</title>
+<meta name="description" content="JM² Digital Solutions — a 3-person studio taking projects from discovery to deployment. Development, security, design, and delivery, handled end to end.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ SKIP LINK ============ -->
+<a class="skip-link" href="#home">Skip to content</a>
+
+<!-- ============ TOP NAV ============ -->
+<header class="topnav">
+  <a href="#home" class="brand" data-nav="0">
+    <span class="brand-mark">JM<sup>2</sup></span>
+    <span class="brand-name">Digital&nbsp;Solutions</span>
+  </a>
+
+  <nav class="nav-links" aria-label="Primary">
+    <button class="nav-btn" data-nav="0"><span class="nav-idx">00</span>Home</button>
+    <button class="nav-btn" data-nav="1"><span class="nav-idx">01</span>Process</button>
+    <button class="nav-btn" data-nav="2"><span class="nav-idx">02</span>Team</button>
+    <button class="nav-btn" data-nav="3"><span class="nav-idx">03</span>Arsenal</button>
+    <button class="nav-btn" data-nav="4"><span class="nav-idx">04</span>Demo</button>
+    <button class="nav-btn" data-nav="5"><span class="nav-idx">05</span>Contact</button>
+  </nav>
+
+  <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ============ SIGNAL TRACK (signature element) ============ -->
+<div class="signal-track" aria-hidden="true">
+  <div class="signal-line"></div>
+  <div class="signal-dot" id="signalDot"></div>
+  <div class="signal-node" data-node="0"></div>
+  <div class="signal-node" data-node="1"></div>
+  <div class="signal-node" data-node="2"></div>
+  <div class="signal-node" data-node="3"></div>
+  <div class="signal-node" data-node="4"></div>
+  <div class="signal-node" data-node="5"></div>
+</div>
+
+<!-- ============ HORIZONTAL TRACK ============ -->
+<main id="track" class="track">
+
+  <!-- ============ 00 HOME ============ -->
+  <section id="home" class="slide slide-home" aria-label="Home">
+    <div class="slide-inner">
+      <p class="eyebrow mono">STUDIO STATUS · <span class="dot-live"></span> ACCEPTING NEW PROJECTS</p>
+      <h1 class="hero-title">
+        We take your idea <span class="accent">horizontally</span><br>
+        from problem to <span class="accent">production</span>.
+      </h1>
+      <p class="hero-sub">
+        JM² Digital Solutions is a three-person studio that runs discovery, builds, secures,
+        and ships your product — one connected flow, no handoff fumbles.
+      </p>
+      <div class="hero-cta">
+        <button class="btn btn-primary" data-nav="1">See Our Process</button>
+        <button class="btn btn-ghost" data-nav="4">View Our Work</button>
+      </div>
+      <div class="hero-stats mono">
+        <div><span class="stat-num">5</span><span class="stat-label">Phase Pipeline</span></div>
+        <div><span class="stat-num">3</span><span class="stat-label">Dedicated Roles</span></div>
+        <div><span class="stat-num">11</span><span class="stat-label">Core Capabilities</span></div>
+      </div>
+    </div>
+    <p class="scroll-hint mono">USE THE NAV ABOVE — OR ← / → — TO MOVE</p>
+  </section>
+
+  <!-- ============ 01 PROCESS ============ -->
+  <section id="process" class="slide slide-process" aria-label="Our Process">
+    <div class="slide-inner">
+      <p class="eyebrow mono">HOW WORK MOVES</p>
+      <h2 class="section-title">One flow. Five phases. Zero guesswork.</h2>
+      <p class="section-sub">From the first budget conversation to the day you get full access, every step is logged, agreed, and handed off cleanly.</p>
+
+      <div class="flow-grid">
+        <article class="flow-card">
+          <span class="flow-num mono">01</span>
+          <h3>Discovery &amp; Deal Lock</h3>
+          <p>You bring the problem, the background, and the budget. Our client handler negotiates scope until it's locked, and requirements land in the project record.</p>
+        </article>
+        <article class="flow-card">
+          <span class="flow-num mono">02</span>
+          <h3>Agile Sprint Planning</h3>
+          <p>The whole team brainstorms the technical approach. Tasks, deadlines, and an active sprint backlog get assigned before a line of code is written.</p>
+        </article>
+        <article class="flow-card">
+          <span class="flow-num mono">03</span>
+          <h3>Prototyping &amp; Feedback</h3>
+          <p>Wireframes and demos come first — not a blind build. You can request changes anytime here, and we adjust until it's approved.</p>
+        </article>
+        <article class="flow-card">
+          <span class="flow-num mono">04</span>
+          <h3>Core Dev &amp; Security</h3>
+          <p>Approved specs go into full build: code, integrations, and security protocols, bundled into a release candidate ready for testing.</p>
+        </article>
+        <article class="flow-card">
+          <span class="flow-num mono">05</span>
+          <h3>QA, Payment &amp; Handoff</h3>
+          <p>Vulnerability checks and audits run in parallel with billing. Once payment clears, you get the live product, full access, and guides.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 02 TEAM ============ -->
+  <section id="team" class="slide slide-team" aria-label="Our Team">
+    <div class="slide-inner">
+      <p class="eyebrow mono">WHO YOU'RE WORKING WITH</p>
+      <h2 class="section-title">Three roles. No dilution.</h2>
+      <p class="section-sub">Every project runs through the same three people, so nothing gets lost between departments — because there aren't any.</p>
+
+      <div class="team-grid">
+        <article class="team-card">
+          <div class="team-avatar mono">MJ</div>
+          <span class="team-role-tag mono">M1 · CLIENT HANDLER</span>
+          <h3>Maitri S. Joshi</h3>
+          <p>Owns discovery through handoff on the client side — negotiates scope, runs prototype reviews, and is the one line you'll always have open.</p>
+        </article>
+        <article class="team-card">
+          <div class="team-avatar mono">MN</div>
+          <span class="team-role-tag mono">M2 · CORE DEVELOPER</span>
+          <h3>Milan M. Nai</h3>
+          <p>Builds the product — code, integrations, and security protocols — and carries it through QA, vulnerability checks, and audits before release.</p>
+        </article>
+        <article class="team-card">
+          <div class="team-avatar mono">JR</div>
+          <span class="team-role-tag mono">M3 · OPERATIONS MANAGER</span>
+          <h3>Jax M. Rami</h3>
+          <p>Runs the sprint: assigns tasks and deadlines, keeps the backlog honest, and triggers billing and the payment milestone at handoff.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 03 ARSENAL ============ -->
+  <section id="arsenal" class="slide slide-arsenal" aria-label="Technical Arsenal">
+    <div class="slide-inner">
+      <p class="eyebrow mono">TECHNICAL ARSENAL</p>
+      <h2 class="section-title">What we bring to every build.</h2>
+      <p class="section-sub">The stack, the checks, and the platforms that carry a project from a Figma frame to a domain you own.</p>
+
+      <div class="arsenal-grid">
+        <div class="arsenal-chip"><span class="chip-tag mono">BUILD</span>Frontend Development</div>
+        <div class="arsenal-chip"><span class="chip-tag mono">BUILD</span>Backend Development</div>
+        <div class="arsenal-chip"><span class="chip-tag mono">CHECK</span>Testing</div>
+        <div class="arsenal-chip"><span class="chip-tag mono">CHECK</span>Security Audits</div>
+        <div class="arsenal-chip"><span class="chip-tag mono">CHECK</span>Quality Assurance</div>
+        <div class="arsenal-chip"><span class="chip-tag mono">CARE</span>Maintenance</div>
+        <div class="arsenal-chip"><span class="chip-tag mono">SHIP</span>GitHub &amp; Custom Domains</div>
+        <div class="arsenal-chip"><span class="chip-tag mono">SHIP</span>Netlify &amp; Render Deployment</div>
+        <div class="arsenal-chip"><span class="chip-tag mono">DESIGN</span>Figma &amp; v0</div>
+        <div class="arsenal-chip"><span class="chip-tag mono">DATA</span>Analytics — Python &amp; Java</div>
+        <div class="arsenal-chip"><span class="chip-tag mono">CLOUD</span>AWS Services</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 04 DEMO / WORK ============ -->
+  <section id="work" class="slide slide-work" aria-label="Our Work">
+    <div class="slide-inner">
+      <p class="eyebrow mono">SELECTED BUILDS</p>
+      <h2 class="section-title">Work that's live right now.</h2>
+      <p class="section-sub">Four projects, four different problems. Click through — they're real, deployed products.</p>
+
+      <div class="work-grid">
+
+        <article class="work-card work-card--screenshot">
+          <a class="work-preview" href="https://rknine-ai.netlify.app/login" target="_blank" rel="noopener">
+            <img src="assets/rknine-preview.png" alt="RKnine AI cybersecurity dashboard preview" loading="lazy">
+            <span class="work-visit mono">VISIT LIVE SITE ↗</span>
+          </a>
+          <div class="work-body">
+            <span class="work-tag mono">CYBERSECURITY · SOC PLATFORM</span>
+            <h3>RKnine AI</h3>
+            <p>A cybersecurity intelligence workspace built for analysts — threat triage, a live SOC dashboard, and an AI assistant for security guidance, all in one console.</p>
+            <a class="work-link mono" href="https://rknine-ai.netlify.app/login" target="_blank" rel="noopener">rknine-ai.netlify.app ↗</a>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <a class="work-preview work-preview--generated" href="https://acarelearn.netlify.app/" target="_blank" rel="noopener" data-mock="acare">
+            <span class="work-visit mono">VISIT LIVE SITE ↗</span>
+          </a>
+          <div class="work-body">
+            <span class="work-tag mono">EDUCATION · NURSING</span>
+            <h3>ACareLearn</h3>
+            <p>A learning platform built for nursing students — structured study material and practice tools designed around how clinical students actually revise.</p>
+            <a class="work-link mono" href="https://acarelearn.netlify.app/" target="_blank" rel="noopener">acarelearn.netlify.app ↗</a>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <a class="work-preview work-preview--generated" href="https://cyberalex22.netlify.app/" target="_blank" rel="noopener" data-mock="cyber">
+            <span class="work-visit mono">VISIT LIVE SITE ↗</span>
+          </a>
+          <div class="work-body">
+            <span class="work-tag mono">CYBERSECURITY</span>
+            <h3>CyberAlex22</h3>
+            <p>A security-focused build centered on clear, approachable threat awareness — bringing cyber-safety concepts to users without the jargon overload.</p>
+            <a class="work-link mono" href="https://cyberalex22.netlify.app/" target="_blank" rel="noopener">cyberalex22.netlify.app ↗</a>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <a class="work-preview work-preview--generated" href="https://v0-speemark-website-design.vercel.app/" target="_blank" rel="noopener" data-mock="speemark">
+            <span class="work-visit mono">VISIT LIVE SITE ↗</span>
+          </a>
+          <div class="work-body">
+            <span class="work-tag mono">DESIGN · FLAGSHIP</span>
+            <h3>Speemark</h3>
+            <p>Our most refined design work to date — a polished brand site built to show exactly how far our design-to-code pipeline can go on a flagship build.</p>
+            <a class="work-link mono" href="https://v0-speemark-website-design.vercel.app/" target="_blank" rel="noopener">v0-speemark-website-design.vercel.app ↗</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 05 CONTACT ============ -->
+  <section id="contact" class="slide slide-contact" aria-label="Contact Us">
+    <div class="slide-inner">
+      <p class="eyebrow mono">GET IN TOUCH</p>
+      <h2 class="section-title">Let's lock the deal.</h2>
+      <p class="section-sub">Tell us the problem and the budget — Phase 01 starts the moment you reach out.</p>
+
+      <div class="contact-grid">
+        <div class="contact-block">
+          <span class="contact-label mono">EMAIL</span>
+          <a href="mailto:speemark894@gmail.com">speemark894@gmail.com</a>
+        </div>
+        <div class="contact-block">
+          <span class="contact-label mono">PHONE</span>
+          <a href="tel:+919512043124">+91 95120 43124</a>
+          <a href="tel:+919265856989">+91 92658 56989</a>
+          <a href="tel:+919106256107">+91 91062 56107</a>
+        </div>
+        <div class="contact-block">
+          <span class="contact-label mono">STUDIO</span>
+          <p>Ahmedabad, Gujarat<br>India</p>
+        </div>
+      </div>
+
+      <a class="btn btn-primary btn-large" href="mailto:speemark894@gmail.com?subject=New%20Project%20Inquiry">Start a Project ↗</a>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-mark">JM<sup>2</sup></span>
+          <span class="brand-name">Digital&nbsp;Solutions</span>
+          <p>Discovery to deployment, handled by three people who don't hand your project off.</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <span class="mono footer-heading">NAVIGATE</span>
+            <button data-nav="0">Home</button>
+            <button data-nav="1">Process</button>
+            <button data-nav="2">Team</button>
+            <button data-nav="3">Arsenal</button>
+            <button data-nav="4">Demo</button>
+          </div>
+          <div class="footer-col">
+            <span class="mono footer-heading">CONTACT</span>
+            <a href="mailto:speemark894@gmail.com">speemark894@gmail.com</a>
+            <a href="tel:+919512043124">+91 95120 43124</a>
+            <span>Ahmedabad, India</span>
+          </div>
+          <div class="footer-col">
+            <span class="mono footer-heading">DEPLOY STACK</span>
+            <span>GitHub</span>
+            <span>Netlify · Render</span>
+            <span>AWS</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom mono">
+        <span>© <span id="year"></span> JM² Digital Solutions. All rights reserved.</span>
+        <span>Built horizontally, shipped vertically.</span>
+      </div>
+    </footer>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
